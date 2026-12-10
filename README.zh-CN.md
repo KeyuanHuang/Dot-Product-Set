@@ -10,7 +10,9 @@ $$\Pi^x(E) := \lbrace x\cdot y: y\in E\rbrace.$$
 本项目用 Lean 4 形式化了如下定理：
 
 > 对每个整数 $n\ge 2$，存在非空紧集 $E\subset\mathbb{R}^n$，满足
+> 
 > $$\dim_H E=(n+1)/2,\qquad \mathcal{H}^{(n+1)/2}(E)=0,$$
+> 
 > 并且对每个 $x\in E$ 有 $\mathcal{L}^1(\Pi^x(E))=0$。
 
 ## 背景
