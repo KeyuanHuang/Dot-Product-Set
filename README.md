@@ -10,7 +10,9 @@ $$\Pi^x(E) := \lbrace x\cdot y: y\in E\rbrace.$$
 This project formalizes in Lean 4 the following theorem:
 
 > For every integer $n\ge 2$ there is a nonempty compact set $E\subset\mathbb{R}^n$ with
+> 
 > $$\dim_H E=(n+1)/2,\qquad \mathcal{H}^{(n+1)/2}(E)=0,$$
+> 
 > such that $\mathcal{L}^1(\Pi^x(E))=0$ for every $x\in E$.
 
 ## Background
